@@ -51,7 +51,7 @@ export default function Home() {
           <div><p className="eyebrow light">BEDDING DEVELOPMENT</p><h3>Quiet character,<br />resolved in every layer.</h3></div>
         </article>
         <article className="small-card">
-          <img src="/images/bow-heart-cushion.jpg" alt="Heart-shaped embroidered decorative cushion" />
+          <img src="/images/pink-bow-bedding.png" alt="Pink bow bedding set with a heart-shaped decorative cushion" />
           <div><p className="eyebrow">DECORATIVE TEXTILES</p><h3>Shape, stitch, and soft structure.</h3></div>
         </article>
       </section>
