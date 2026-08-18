@@ -78,7 +78,7 @@ export default function Home() {
           <p>Stitch density. Thread tone. Edge construction. Scale and placement. We treat these details as part of the design—not as an afterthought—so the finished piece feels intentional from a distance and up close.</p>
           <div className="detail-thumbs">
             <img src="/images/layered-ruffle-detail.jpg" alt="Layered ruffle construction detail" />
-            <img src="/images/mini-embroidery-detail.jpg" alt="Miniature embroidery placement detail" />
+            <img src="/images/woven-chenille-colors.jpg" alt="Woven chenille fabric color and texture options" />
           </div>
         </div>
       </section>
