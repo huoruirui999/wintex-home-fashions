@@ -54,6 +54,7 @@ h1 { margin:0 0 25px; font-size:clamp(46px,5.3vw,78px); line-height:1.02; letter
 .detail-copy { padding:120px 8vw; background:#f8f6f1; }
 .detail-copy>p:not(.eyebrow) { margin:35px 0 50px; color:#615d55; font:16px/1.8 Georgia,serif; }
 .detail-thumbs { display:grid; grid-template-columns:1fr 1fr; gap:16px; height:210px; }
+.detail-thumbs-single { grid-template-columns:1fr; height:300px; }
 .process { padding:130px 6vw; background:#283029; color:#f3efe7; }
 .section-heading.compact { display:block; }
 .section-heading.compact h2 { max-width:none; }

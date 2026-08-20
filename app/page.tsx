@@ -76,9 +76,8 @@ export default function Home() {
           <p className="eyebrow">CRAFT & DETAIL</p>
           <h2>Small decisions shape the whole product.</h2>
           <p>Stitch density. Thread tone. Edge construction. Scale and placement. We treat these details as part of the design—not as an afterthought—so the finished piece feels intentional from a distance and up close.</p>
-          <div className="detail-thumbs">
-            <img src="/images/layered-ruffle-detail.jpg" alt="Layered ruffle construction detail" />
-            <img src="/images/woven-chenille-colors.jpg" alt="Woven chenille fabric color and texture options" />
+          <div className="detail-thumbs detail-thumbs-single">
+            <img src="/images/sheep-embroidery-detail.png" alt="Sheep embroidery cushion surrounded by floral stitching" />
           </div>
         </div>
       </section>
