@@ -71,7 +71,7 @@ export default function Home() {
       </section>
 
       <section className="detail-story" id="details">
-        <div className="detail-image"><img src="/images/bow-embroidery-detail.jpg" alt="Close view of precise bow embroidery" /></div>
+        <div className="detail-image"><img src="/images/rust-textured-cushion.png" alt="Rust-toned textured cushion styled on a neutral sofa" /></div>
         <div className="detail-copy">
           <p className="eyebrow">CRAFT & DETAIL</p>
           <h2>Small decisions shape the whole product.</h2>
